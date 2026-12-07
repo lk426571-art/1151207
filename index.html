@@ -1,1 +1,223 @@
-大家好，我是Leo hung
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>台中小吃散步</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f8f3e9;
+      --ink: #2d231d;
+      --rust: #9b3826;
+      --line: #decfbb;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: system-ui, "Microsoft JhengHei", sans-serif;
+      line-height: 1.65;
+    }
+
+    .wrap {
+      width: min(100% - 36px, 960px);
+      margin-inline: auto;
+    }
+
+    header {
+      background: #82321f;
+      color: #fff6e7;
+      padding: clamp(44px, 8vw, 98px) 0;
+      border-bottom: 8px solid #e1aa60;
+    }
+
+    h1, h2, h3, p { margin: 0; }
+
+    h1 {
+      font-size: clamp(2.6rem, 8vw, 5rem);
+      line-height: 1.15;
+      letter-spacing: .04em;
+      margin-bottom: 16px;
+    }
+
+    header p {
+      font-size: clamp(1rem, 2vw, 1.2rem);
+      max-width: 38ch;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    a {
+      color: var(--rust);
+      text-underline-offset: .2em;
+    }
+
+    nav a {
+      background: #fffaf2;
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 5px 14px;
+      text-decoration: none;
+    }
+
+    nav a:hover { background: #f0e2cd; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+
+    section {
+      padding: 28px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .district {
+      color: var(--rust);
+      font-weight: 650;
+      font-size: .9rem;
+    }
+
+    h2 { font-size: 1.8rem; }
+
+    section > p:last-of-type {
+      margin-bottom: 14px;
+      color: #645347;
+    }
+
+    ul {
+      padding: 0;
+      margin: 0;
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+      gap: 10px;
+    }
+
+    li {
+      padding: 15px 17px;
+      background: #fffcf5;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+    }
+
+    h3 { font-size: 1.14rem; margin-bottom: 4px; }
+    li p { color: #514238; }
+    footer { padding: 20px 0 35px; font-size: .9rem; }
+  </style>
+</head>
+<body id="top">
+  <header>
+    <div class="wrap">
+      <h1>台中小吃散步</h1>
+      <p>從第二市場的古早味早餐，到豐原廟東的排骨酥麵。按區域找 12 道代表小吃和伴手禮。</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <nav aria-label="按區域瀏覽">
+      <a href="#old">舊城市場</a>
+      <a href="#night">夜市商圈</a>
+      <a href="#fengyuan">豐原廟東</a>
+      <a href="#coast">海線小吃</a>
+    </nav>
+
+    <section id="old" aria-labelledby="old-title">
+      <p class="district">中區・西區</p>
+      <h2 id="old-title">舊城市場</h2>
+      <p>第二市場、第五市場</p>
+      <ul>
+        <li>
+          <h3>爌肉飯</h3>
+          <p>滷得入味的帶皮豬肉配白飯，一碗就能當正餐。</p>
+        </li>
+        <li>
+          <h3>蘿蔔糕、米腸加蛋</h3>
+          <p>第二市場的經典組合。煎蘿蔔糕、糯米腸和荷包蛋一起吃。</p>
+        </li>
+        <li>
+          <h3>蚵仔粥</h3>
+          <p>第五市場的古早味，鮮蚵煮粥，常搭一盤炸燒肉。</p>
+        </li>
+        <li>
+          <h3>太陽餅</h3>
+          <p>酥皮裡包著帶麥芽香的甜餡。想買伴手禮，可以逛中區台灣大道一段一帶。</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="night" aria-labelledby="night-title">
+      <p class="district">西屯區・北區</p>
+      <h2 id="night-title">夜市商圈</h2>
+      <p>逢甲夜市、一中商圈</p>
+      <ul>
+        <li>
+          <h3>大腸包小腸</h3>
+          <p>逢甲常見的夜市小吃，把糯米腸剖開夾烤香腸，配蒜片或酸菜。</p>
+        </li>
+        <li>
+          <h3>炒麵麵包</h3>
+          <p>把炒麵夾進麵包，鹹香又有飽足感，適合在逢甲邊走邊吃。</p>
+        </li>
+        <li>
+          <h3>炸雞排</h3>
+          <p>一中商圈常見的現炸點心，外皮酥脆，適合兩人分著吃。</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="fengyuan" aria-labelledby="fengyuan-title">
+      <p class="district">豐原區</p>
+      <h2 id="fengyuan-title">豐原廟東</h2>
+      <p>慈濟宮旁的廟東商圈</p>
+      <ul>
+        <li>
+          <h3>排骨酥麵</h3>
+          <p>炸排骨燉到肉質軟嫩，湯頭帶著排骨酥的香氣。</p>
+        </li>
+        <li>
+          <h3>菱角酥</h3>
+          <p>菱角裹粉下鍋炸，外酥內鬆，趁熱吃最香。</p>
+        </li>
+        <li>
+          <h3>鳳梨冰</h3>
+          <p>帶著鳳梨果香的古早味冰品，吃完鹹食後來一碗剛好。</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="coast" aria-labelledby="coast-title">
+      <p class="district">清水區・大甲區</p>
+      <h2 id="coast-title">海線小吃</h2>
+      <p>清水市區、大甲鎮瀾宮周邊</p>
+      <ul>
+        <li>
+          <h3>清水米糕</h3>
+          <p>糯米蒸熟後淋上肉燥或醬汁，每家店的調味各有特色。</p>
+        </li>
+        <li>
+          <h3>大甲奶油酥餅</h3>
+          <p>大甲的糕餅伴手禮，外皮酥鬆，內餡帶奶油香。</p>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>
+      資料參考　
+      <a href="https://travel.taichung.gov.tw/zh-tw/attractions/intro/70">第二市場</a>・
+      <a href="https://travel.taichung.gov.tw/file/1532/#page=32">臺中觀光手冊</a>・
+      <a href="https://travel.taichung.gov.tw/file/1636/#page=142">FUN! 臺中</a>・
+      <a href="https://travel.taichung.gov.tw/file/1729/#page=1">臺中特產與美食</a>
+    </p>
+    <p><a href="#top">回到頁首 ↑</a></p>
+  </footer>
+</body>
+</html>
